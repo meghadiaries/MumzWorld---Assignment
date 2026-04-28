@@ -1,0 +1,205 @@
+{
+  "categories": [
+    {
+      "name": "Strollers",
+      "products": [
+        {
+          "id": "s1",
+          "name": "Teknum Travel Cabin Stroller",
+          "price": 349,
+          "weight": "5.5 kg",
+          "cabinApproved": true,
+          "features": "Compact fold, cup holder, easy for travel",
+          "bestFor": "Frequent flyers and short city trips",
+          "pros": ["Extremely lightweight", "Fits in overhead bin", "Great price"],
+          "cons": ["Small wheels not for sand", "Limited basket space"],
+          "reviews": [
+            {"author": "Fatima S.", "text": "Perfect for our flight to London. Fits right in the overhead!"},
+            {"author": "Sarah L.", "text": "A bit shaky on rough pavements but amazing for the airport."}
+          ]
+        },
+        {
+          "id": "s2",
+          "name": "Bugaboo Fox 5 Stroller",
+          "price": 5300,
+          "weight": "10.4 kg",
+          "cabinApproved": false,
+          "features": "Advanced suspension, large basket, all-terrain wheels",
+          "bestFor": "Everyday use, luxury, rough terrain",
+          "pros": ["Unbeatable smooth ride", "Huge storage", "High-end quality"],
+          "cons": ["Expensive", "Bulky for small car boots"],
+          "reviews": [
+            {"author": "Jessica M.", "text": "The suspension is magic. Baby sleeps through every bump."},
+            {"author": "Amira K.", "text": "It is heavy but worth it for the comfort."}
+          ]
+        },
+        {
+          "id": "s3",
+          "name": "Babyzen YOYO2 Stroller",
+          "price": 2100,
+          "weight": "6.2 kg",
+          "cabinApproved": true,
+          "features": "Iconic fold, modular system, chic design",
+          "bestFor": "Style-conscious urban parents",
+          "pros": ["Ultra compact", "High resale value", "One-hand drive"],
+          "cons": ["Small basket", "Accessories sold separately"],
+          "reviews": [
+            {"author": "Lina R.", "text": "The classic travel stroller. Expensive but worth every fil."},
+            {"author": "Hessa A.", "text": "Love how small it folds. Fits in our Mini Cooper easily!"}
+          ]
+        },
+        {
+          "id": "s4",
+          "name": "Evenflo Pivot Vizor Stroller",
+          "price": 1450,
+          "weight": "11.2 kg",
+          "cabinApproved": false,
+          "features": "Integrated privacy shade, reversible seat",
+          "bestFor": "Quiet naps and sun protection",
+          "pros": ["Full coverage shade", "Sturdy frame", "Large wheels"],
+          "cons": ["Heavier than travel models"],
+          "reviews": [
+            {"author": "Mariam T.", "text": "The shade is a lifesaver for summer naps."}
+          ]
+        },
+        {
+          "id": "s5",
+          "name": "Graco Breaze Lite Stroller",
+          "price": 599,
+          "weight": "6.5 kg",
+          "cabinApproved": false,
+          "features": "One-hand fold, lightweight, multi-position recline",
+          "bestFor": "Budget-conscious city walking",
+          "pros": ["Very easy to fold", "Good value", "Light enough for stairs"],
+          "cons": ["Not for overhead bins"],
+          "reviews": [
+            {"author": "Laila J.", "text": "Great for quick trips to the mall."}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Feeding",
+      "products": [
+        {
+          "id": "f1",
+          "name": "Philips Avent Natural Baby Bottle",
+          "price": 65,
+          "features": "Wide breast-shaped teat, anti-colic valve",
+          "bestFor": "Combining breast and bottle feeding",
+          "pros": ["Easy to clean", "BPA free", "Natural latch"],
+          "cons": ["Replacement teats can be pricey"],
+          "reviews": [
+            {"author": "Maya R.", "text": "The only bottle my baby would take. Highly recommend."}
+          ]
+        },
+        {
+          "id": "f2",
+          "name": "Medela Swing Maxi Double Electric Breast Pump",
+          "price": 1200,
+          "features": "2-Phase Expression technology, portable",
+          "bestFor": "Moms who need to express milk frequently",
+          "pros": ["Very efficient", "Saves time", "Easy to use"],
+          "cons": ["Can be a bit noisy", "Expensive initial cost"],
+          "reviews": [
+            {"author": "Noura A.", "text": "Game changer for my return to work."}
+          ]
+        },
+        {
+          "id": "f3",
+          "name": "Beaba Babycook Solo",
+          "price": 850,
+          "features": "4-in-1 food processor (steams, blends, defrosts, reheats)",
+          "bestFor": "Making fresh baby food at home",
+          "pros": ["Fast cooking", "Healthy meals", "Easy cleanup"],
+          "cons": ["Small capacity"],
+          "reviews": [
+            {"author": "Dana S.", "text": "Made weaning so much easier!"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Toys",
+      "products": [
+        {
+          "id": "t1",
+          "name": "Fisher-Price Deluxe Kick & Play Piano Gym",
+          "price": 249,
+          "features": "4 ways to play, 20+ songs and phrases",
+          "bestFor": "Babies aged 0-12 months",
+          "pros": ["Keeps baby engaged", "Washable mat", "Grows with baby"],
+          "cons": ["Takes up some floor space"],
+          "reviews": [
+            {"author": "Zainab S.", "text": "My son loves kicking the piano! Keeps him busy for 30 mins."}
+          ]
+        },
+        {
+          "id": "t2",
+          "name": "LEGO DUPLO Classic Deluxe Brick Box",
+          "price": 199,
+          "features": "85 colourful bricks, numbered blocks",
+          "bestFor": "Toddlers aged 1.5+ years",
+          "pros": ["Safe for small hands", "Educational", "Endless creativity"],
+          "cons": ["Hard to step on in the dark!"],
+          "reviews": [
+            {"author": "Omar K.", "text": "Great first LEGO set. My daughter loves building towers."}
+          ]
+        },
+        {
+          "id": "t3",
+          "name": "VTech Sit-to-Stand Learning Walker",
+          "price": 215,
+          "features": "Interactive panel, 70+ songs, speed control",
+          "bestFor": "Babies learning to walk",
+          "pros": ["Very sturdy", "Entertaining", "Adjustable tension"],
+          "cons": ["Can be loud"],
+          "reviews": [
+            {"author": "Sara H.", "text": "My daughter walked her first steps with this!"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Diapers",
+      "products": [
+        {
+          "id": "d1",
+          "name": "Pampers Premium Care Size 3",
+          "price": 85,
+          "features": "Soft like silk, 12 hours dryness",
+          "bestFor": "Daily use for active babies",
+          "pros": ["Absorbs quickly", "No rashes", "Great fit"],
+          "cons": ["Slightly more expensive than basic range"],
+          "reviews": [
+            {"author": "Hessa M.", "text": "The best diapers in the market. No leaks ever."}
+          ]
+        },
+        {
+          "id": "d2",
+          "name": "Huggies Extra Care Size 4",
+          "price": 79,
+          "features": "Soft pillows for comfort, wetness indicator",
+          "bestFor": "Night-time dryness",
+          "pros": ["Very soft", "Indicator is helpful", "Good value"],
+          "cons": ["Can be bulky"],
+          "reviews": [
+            {"author": "Laila B.", "text": "Love the wetness indicator. Very soft on baby's skin."}
+          ]
+        },
+        {
+          "id": "d3",
+          "name": "WaterWipes Biodegradable Baby Wipes",
+          "price": 125,
+          "features": "99.9% water, unscented, hypoallergenic",
+          "bestFor": "Sensitive newborn skin",
+          "pros": ["Purest wipes", "No chemicals", "Eco-friendly"],
+          "cons": ["Wipes can stick together"],
+          "reviews": [
+            {"author": "Mona L.", "text": "The only wipes I trust for my newborn."}
+          ]
+        }
+      ]
+    }
+  ]
+}
